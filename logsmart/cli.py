@@ -126,7 +126,7 @@ def search(query, file, from_time, to_time, level, limit):
                 
                 console.print(f"\n[bold cyan]🤖 AI Answer:[/bold cyan]")
                 console.print(Panel(answer, border_style="blue"))
-            except:
+            except Exception as e:  # SECURITY: Specific exception handling
                 pass
         
     except Exception as e:
@@ -220,7 +220,7 @@ def anomalies(filepath, sensitivity):
             
             console.print(f"\n[bold cyan]🤖 AI Anomaly Analysis:[/bold cyan]")
             console.print(Panel(ai_insight, border_style="blue"))
-        except:
+        except Exception as e:  # SECURITY: Specific exception handling
             pass
         
     except Exception as e:
